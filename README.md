@@ -4,10 +4,10 @@
 I'm a **Business Informatics (Software Engineering) student** and a **freelance software developer**. I work in the tech industry while also managing various projects in my free time.
 
 ## 🔥 What I Do
-- **Freelance Developer**: Specializing in **PHP (CakePHP), JavaScript (Node.js, React, Next.js, Express.js), MySQL, and more**
-- **Tech Consultant**: Working on **enterprise software solutions, AI, and backend systems**
-- **Community Manager**: Leading **44th Network** and developing tools like **CAS (Central Administration Service)**
-- **University Representative**: Active in student organizations, managing finance, events, and administrative tasks
+- **Freelance Developer**
+- **Tech Consultant**
+- **Community Manager**
+- **University Representative**
 
 ## 🛠️ Tech Stack
 - **Languages**: `PHP`, `JavaScript (Node.js, Express.js, Three.js)`, `Java`, `HTML`, `CSS`
