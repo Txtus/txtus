@@ -4,7 +4,7 @@
 
 **Web apps, integrations and automation. From idea to production.**
 
-Freelance Developer · Tech Consultant · University Representative
+Freelance Developer & Tech Consultant
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://github.com/Txtus?tab=repositories&language=typescript)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
