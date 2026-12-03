@@ -6,7 +6,6 @@ I'm a **Business Informatics (Software Engineering) student** and a **freelance 
 ## 🔥 What I Do
 - **Freelance Developer**
 - **Tech Consultant**
-- **Community Manager**
 - **University Representative**
 
 ## 🚀 Featured Projects
