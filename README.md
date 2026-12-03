@@ -8,10 +8,6 @@ I'm a **Business Informatics (Software Engineering) student** and a **freelance 
 - **Tech Consultant**
 - **University Representative**
 
-## 🚀 Featured Projects
-- **[mail-mcp](https://github.com/Txtus/mail-mcp)**: an MCP server that lets AI assistants work with mail.
-- **[typst-dhbw-template](https://github.com/Txtus/typst-dhbw-template)**: an unofficial Typst template for DHBW papers.
-
 ## 🛠️ Tech Stack
 - **Languages**: `TypeScript`, `JavaScript (Node.js, Express.js, Three.js)`, `PHP`, `Swift`, `Java`, `HTML`, `CSS`
 - **Frameworks & Tools**: `Next.js`, `React`, `Svelte`, `CakePHP`, `Typst`
