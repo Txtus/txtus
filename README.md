@@ -10,7 +10,7 @@ I'm a **Business Informatics (Software Engineering) student** and a **freelance 
 - **University Representative**
 
 ## 🚀 Featured Projects
-- **[Boxbox](https://github.com/Txtus/boxbox-site)**: a macOS sidebar for all running Claude Code, Copilot CLI and Codex sessions. Shows status and approvals, one click jumps to the right terminal. Install via [Homebrew](https://github.com/Txtus/homebrew-boxbox) or [download](https://github.com/Txtus/boxbox-releases).
+- **[Boxbox](https://txtus.github.io/boxbox-site/)**: a macOS sidebar for all running Claude Code, Copilot CLI and Codex sessions. Shows status and approvals, one click jumps to the right terminal. Install via [Homebrew](https://github.com/Txtus/homebrew-boxbox) or [download](https://github.com/Txtus/boxbox-releases).
 - **[mail-mcp](https://github.com/Txtus/mail-mcp)**: an MCP server that lets AI assistants work with mail.
 - **[typst-dhbw-template](https://github.com/Txtus/typst-dhbw-template)**: an unofficial Typst template for DHBW papers.
 
@@ -20,7 +20,7 @@ I'm a **Business Informatics (Software Engineering) student** and a **freelance 
 - **Platforms & APIs**: `WordPress`, `Shopify`, `MySQL`, `Booqable`, `WeClapp API`, `Discord.js`, `MCP`
 
 ## 📫 Let's Connect
-- **Website**: Coming soon
+- **Website**: [titusnachtwey.de](https://titusnachtwey.de)
 - **GitHub**: [@Txtus](https://github.com/Txtus)
 
 🔹 Always open to new projects, collaborations, and opportunities!
