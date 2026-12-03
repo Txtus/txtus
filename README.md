@@ -2,7 +2,7 @@
 
 # Hi, I'm Titus 👋
 
-**Web apps, integrations and automation. Built for clients, shaped by university.**
+**Web apps, integrations and automation. From idea to production.**
 
 Freelance Developer · Tech Consultant · University Representative
 
@@ -12,7 +12,6 @@ Freelance Developer · Tech Consultant · University Representative
 [![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white)](https://svelte.dev)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
-[![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](https://www.swift.org)
 
 <br>
 
@@ -65,7 +64,7 @@ Studying Business Informatics with a focus on software engineering and represent
 
 | Area                | Tools                                                                |
 | ------------------- | -------------------------------------------------------------------- |
-| **Languages**       | `TypeScript` `JavaScript` `PHP` `Swift` `Java` `HTML` `CSS`          |
+| **Languages**       | `TypeScript` `JavaScript` `PHP` `Java` `HTML` `CSS`          |
 | **Frameworks**      | `Next.js` `React` `Svelte` `Express.js` `Three.js` `CakePHP`         |
 | **Platforms & APIs**| `WordPress` `Shopify` `MySQL` `Booqable` `WeClapp API` `Discord.js` `MCP` |
 | **Docs**            | `Typst`                                                              |
